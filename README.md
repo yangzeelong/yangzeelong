@@ -16,9 +16,7 @@ I'm a software engineer interested in **C++**, **computer vision**, **deep learn
 | Project | Description |
 | --- | --- |
 | [NexusFlow](https://github.com/yangzeelong/Nexusflow) | A C++ DAG and dataflow framework. |
-| [AI-Football](https://github.com/yangzeelong/AI-Football) | An AI and football-related exploration project. |
-| [OpenAIglasses_for_Navigation](https://github.com/yangzeelong/OpenAIglasses_for_Navigation) | An exploration of AI-powered glasses for navigation. |
-| [Office Break Game](https://github.com/yangzeelong/office-break-game) | Small browser games for a short break at work. |
+| [Containers](https://github.com/yangzeelong/Containers) | C++ container implementations and related experiments. |
 | [My Blog](https://yangzeelong.github.io/my-blog/) | Engineering notes, technical deep dives, and everyday thoughts. |
 
 ## Tech Stack
