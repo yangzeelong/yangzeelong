@@ -16,7 +16,7 @@ I'm a software engineer interested in **C++**, **computer vision**, **deep learn
 | Project | Description |
 | --- | --- |
 | [NexusFlow](https://github.com/yangzeelong/Nexusflow) | A C++ DAG and dataflow framework. |
-| [Containers](https://github.com/yangzeelong/Containers) | C++ container implementations and related experiments. |
+| [bb-core](https://github.com/yangzeelong/bb-core) | C++ container implementations and related experiments. |
 | [My Blog](https://yangzeelong.github.io/my-blog/) | Engineering notes, technical deep dives, and everyday thoughts. |
 
 ## Tech Stack
